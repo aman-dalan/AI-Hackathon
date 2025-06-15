@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from routers import mentor, code_agent, problems
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Espyr DSA Coach API")
 
 # Allow CORS for React frontend (adjust origin if needed)

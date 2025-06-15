@@ -22,6 +22,8 @@ from agents.evaluation_agent import EvaluationAgent
 from agents.testing_agent import TestingAgent
 from agents.orchestrator import orchestrator_router
 
+import utils.transport
+import utils.session
 # Basic Configuration
 load_dotenv()
 st.set_page_config(layout="wide", page_title="DSA Coach Pro")
